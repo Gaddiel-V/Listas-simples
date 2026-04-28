@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Listas simples/Listas simples.vcxproj" Id="2ef647fe-f5f0-40e9-9906-a3ab895a267b" />
+</Solution>
